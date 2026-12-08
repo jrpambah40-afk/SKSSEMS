@@ -48,18 +48,7 @@ A Microsoft Access database application for planning and publishing school exam 
 2. Enroll each student in a class using the enrollment form.
 3. Schedule each exam in the exams timetable form by choosing the class, subject, invigilator, date and times.
 4. Open the reports to view or print the timetable for the whole school, a class, a student or an invigilator.
-
-## Screenshots
-
-<!-- Add your screenshots to an images folder, then link them here. -->
-
-| Main Menu | Exams Timetable Form |
-|---|---|
-| ![Main Menu](images/main-menu.png) | ![Exams Timetable Form](images/exams-timetable-form.png) |
-
-| Class Exam Timetable Report | Overall Exams Timetable Report |
-|---|---|
-| ![Class Report](images/class-report.png) | ![Overall Report](images/overall-report.png) |
+<img width="731" height="392" alt="MainMenu" src="https://github.com/user-attachments/assets/7f8d3e84-32ff-4565-a993-b6855d25156b" />
 
 ## Tools Used
 
